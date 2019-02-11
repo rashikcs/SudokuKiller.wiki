@@ -82,7 +82,7 @@ After a successful build one can easily find the republished code inside the tar
 ### 7. Continuous Delivery:
 Travis CI is a hosted, distributed continuous integration service used to build and test software projects hosted at GitHub. It will build your app and run your tests each time you make a push to the repository.
 
-![https://drive.google.com/open?id=1o3C6N8o4T2XDutrOrXL7Ak-W79QV3eY_](screenshot1)
+[screenshot1][https://drive.google.com/open?id=1o3C6N8o4T2XDutrOrXL7Ak-W79QV3eY_](screenshot1)
 
 For that all you need to do is write a ‘.travis.yml’ file on the root path of your project. This file 
 
