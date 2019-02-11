@@ -103,6 +103,7 @@ The main logic of my program is written on class solve_sudoku.py . Functional pr
 
 [FP](https://drive.google.com/open?id=1Fd3MkQzwiN3oNMiJx3-NSmaH6489t4nc)
 
+### [Full Doc](https://drive.google.com/open?id=1hvyNk5atHlo0C7DVCq5yuB87hv1y-0DX)
 
 ### Video Demonstration of the project:
 [https://drive.google.com/open?id=1q_Rhgevu5Utk3jGz57PhteHzDpHZLDjW](https://drive.google.com/open?id=1q_Rhgevu5Utk3jGz57PhteHzDpHZLDjW)
