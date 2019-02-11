@@ -75,10 +75,17 @@ After a successful build one can easily find the republished code inside the tar
 [Screenshot3](https://drive.google.com/open?id=1o-_lS-uoziCoYQv4dgVwSHHk-zThF087)
 
 ### 7. Continuous Delivery:
+Travis CI is a hosted, distributed continuous integration service used to build and test software projects hosted at GitHub. It will build your app and run your tests each time you make a push to the repository.
 
+![https://drive.google.com/open?id=1o3C6N8o4T2XDutrOrXL7Ak-W79QV3eY_](screenshot1)
 
+For that all you need to do is write a ‘.travis.yml’ file on the root path of your project. This file 
 
+[screenshot2](https://drive.google.com/open?id=1jmmnMxHvUxfPfM0cE-mL0dkGu_nxSpIp)
 
+will contain all the configurations Travis needs to build and run the tests written in your project.
+
+[screenshot3](https://drive.google.com/open?id=1PoBbcAAxQvPKYdA9pr2kH8rqSIGkuir7)
 
 ### 8. DSL:
 Domain Specific Language are language created to support a particular set of tasks, as they are performed in a specific domain. We could be familiar with the typical programming languages. They are tools good enough to create all sort of programming.
