@@ -50,7 +50,7 @@ string_Username = “Code”;
 Clarification comments are intended for anyone (including your future self) who may need to maintain, refactor, or extend your code. Documentation comments are intended for anyone who is likely to consume your source code, but not likely to read through it.
 
 * Verbs to be used for function names and a function shouldn’t do more than one task.
-![https://drive.google.com/open?id=1i2SfrlCP6A6nvr80UVVqmcEtjMYHFoVi](example4)
+[example4](https://drive.google.com/open?id=1i2SfrlCP6A6nvr80UVVqmcEtjMYHFoVi)
 
 (b) Folder Structure : Always create folder according to the file name and if we have more than one file create separate folder for like neural_net here.
 [folder](https://drive.google.com/open?id=1rf-FKC2q0kGrFzTdPjKlV1A_mhoZLhPq)
