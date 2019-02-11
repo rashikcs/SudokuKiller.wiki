@@ -11,6 +11,7 @@ Next it estimates the grid and square locations based solely on the shape of Sud
 
 Next it will send the each box in a grid to the trained neural network model to identify digits. The trained model was collected.
 Now we have the initial sudoku board and it’s just a straightforward puzzle now.The final solution of a sudoku board looks like this.
+
 [Solution](https://drive.google.com/file/d/17_BR6eOBLe88f1B0Gx8kqONKPHBNjR58/view?usp=sharing)
 
 
@@ -38,6 +39,7 @@ A proper naming conventions has to use insetad of bad code like an example :
 strUsername1 = “Code”;  thats a bad syntax
 Instead Use
 string_Username = “Code”; 
+
 [example1](https://drive.google.com/open?id=1TJ6I4wvs5BEt-m39DQahjdm35GGccZft)
 
 * Class Names — Classes and objects should have noun or noun phrase names like Customer, WikiPage, Account, and AddressParser. Avoid words like Manager, Processor, Data, or Info in the name of a class. A class name should not be a verb.
@@ -67,6 +69,7 @@ Clarification comments are intended for anyone (including your future self) who 
 ### 8. DSL:
 Domain Specific Language are language created to support a particular set of tasks, as they are performed in a specific domain. We could be familiar with the typical programming languages. They are tools good enough to create all sort of programming.
 As I don’t have anything in my project which contributes to this section so as an example I have created a simple dsl example (i.e. html page) which uses the canvas element to move element inside the canvas.
+
 [DSL](https://drive.google.com/open?id=1NVI7s1fDYqeo7mTpeNFK5O7TFlAF0LPB)
 
 ### 9. Functional Programming :
