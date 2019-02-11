@@ -45,16 +45,21 @@ string_Username = “Code”;
 * Class Names — Classes and objects should have noun or noun phrase names like Customer, WikiPage, Account, and AddressParser. Avoid words like Manager, Processor, Data, or Info in the name of a class. A class name should not be a verb.
 
 * Method Names —Methods should have verb or verb phrase names like postPayment, deletePage, or save. Accessors, mutators, and predicates should be named for their value and prefixed with get, set. (above picture)
+
 [example2](https://drive.google.com/open?id=1Staka7Y5aQrCKfYp8eGhGTiniWVBXhro)
 
 * Code should explain everything. Modern programming languages are english like through which we can easily explain our point. Correct naming can prevent comments.  However there are also documentation comments and clarification comments. 
+
 [example3](https://drive.google.com/open?id=1I4kPM8qfa9eE5bddIMjzhuBEluhQgFj5)	
+
 Clarification comments are intended for anyone (including your future self) who may need to maintain, refactor, or extend your code. Documentation comments are intended for anyone who is likely to consume your source code, but not likely to read through it.
 
 * Verbs to be used for function names and a function shouldn’t do more than one task.
+
 [example4](https://drive.google.com/open?id=1i2SfrlCP6A6nvr80UVVqmcEtjMYHFoVi)
 
 (b) Folder Structure : Always create folder according to the file name and if we have more than one file create separate folder for like neural_net here.
+
 [folder](https://drive.google.com/open?id=1rf-FKC2q0kGrFzTdPjKlV1A_mhoZLhPq)
 
 ### 6. Build Management:
@@ -62,7 +67,7 @@ PyBuilder is a software build tool written in 100% pure Python, mainly targeting
 
 To build a project using this first one have to create a build file.
 
-[Screenshot1](https://drive.google.com/open?id=1q9jOQbu_-qkZElqcyi32ck9-tEjx9pzn)
+[Screenshot1](https://drive.google.com/open?id=1o3C6N8o4T2XDutrOrXL7Ak-W79QV3eY_)
 
 Now it’s time to tell PyBuilder to
 * execute the tests on each build
