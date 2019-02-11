@@ -1,6 +1,6 @@
 # Welcome to the SudokuKiller wiki!
 ### 1. Introduction:
-User will be able to get the solution of a sudoku puzzle if such image is provided. 
+User will be able to get the solution of a sudoku puzzle if image is provided. 
 After processing the image, the app searches for the four corners of the grid and crop the grid from the image. This was done by image processing techniques rather than machine learning so it may not be entirely accurate every time.
 
 [Board selection](https://drive.google.com/file/d/1YqEGu2L_J3yeYZszDa253u3912LBTHmq/view?usp=sharing)
