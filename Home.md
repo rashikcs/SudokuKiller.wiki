@@ -58,7 +58,21 @@ Clarification comments are intended for anyone (including your future self) who 
 [folder](https://drive.google.com/open?id=1rf-FKC2q0kGrFzTdPjKlV1A_mhoZLhPq)
 
 ### 6. Build Management:
+PyBuilder is a software build tool written in 100% pure Python, mainly targeting Python applications. PyBuilder is based on the concept of dependency based programming, but it also comes with a powerful plugin mechanism, allowing the construction of build life cycles similar to those known from other famous (Java) build tools. 
 
+To build a project using this first one have to create a build file.
+
+[Screenshot1](https://drive.google.com/open?id=1q9jOQbu_-qkZElqcyi32ck9-tEjx9pzn)
+
+Now it’s time to tell PyBuilder to
+* execute the tests on each build
+* break the build (i.e. produce a failure) when a test fails.
+
+[Screenshot2](https://drive.google.com/open?id=1thjq2-tlyjo-XdS68GgVfD0AkEEEbv3Q)
+
+After a successful build one can easily find the republished code inside the target folder.
+
+[Screenshot3](https://drive.google.com/open?id=1o-_lS-uoziCoYQv4dgVwSHHk-zThF087)
 
 ### 7. Continuous Delivery:
 
